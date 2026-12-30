@@ -6,7 +6,7 @@ import type { DateIdea } from "../types";
 function Card({ idea }: { idea: DateIdea }) {
   const [turned, setTurned] = useState(false);
   return (
-    <button type="button" aria-expanded={turned} onClick={() => setTurned(!turned)} className="block aspect-[4/5] w-full text-ink [perspective:1100px]">
+    <button type="button" aria-expanded={turned} onClick={() => setTurned(!turned)} className={`block w-full text-ink [perspective:1100px] transition-[height] duration-500 ${turned ? "h-[25rem] sm:h-[23rem]" : "aspect-[4/5]"}`}>
       <span className={`turn relative block h-full w-full ${turned ? "is-turned" : ""}`}>
         <span className="face paper flex flex-col p-2.5 shadow-[0_20px_40px_-18px_rgb(20_11_43/.9)]">
           <Scene name={idea.scene} className="min-h-0 w-full flex-1" />
