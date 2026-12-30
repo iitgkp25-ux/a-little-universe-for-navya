@@ -62,7 +62,7 @@ function Polaroid({ photo, index, onOpen }: { photo: Photo; index: number; onOpe
   const wide = photo.shape === "wide";
   return (
     <motion.figure
-      className={`relative w-[78vw] max-w-sm shrink-0 snap-center lg:w-auto lg:max-w-none ${wide ? "lg:col-span-2 lg:mx-[9%]" : ""}`}
+      className={`relative mx-auto w-full max-w-sm shrink-0 ${wide ? "lg:col-span-2 lg:mx-[9%]" : "lg:mx-0 lg:max-w-none"}`}
       style={{ rotate: TILTS[index % TILTS.length] }}
       whileHover={{ rotate: 0, scale: 1.02 }}
       transition={{ type: "spring", stiffness: 160, damping: 16 }}
@@ -139,9 +139,7 @@ const Pressed = ({ className }: { className: string }) => (
 
 export function Scrapbook() {
   const [viewing, setViewing] = useState<number | null>(null);
-  const strip = useRef<HTMLDivElement>(null);
   const pages = Array.from({ length: Math.ceil(photos.length / 3) }, (_, p) => photos.slice(p * 3, p * 3 + 3));
-  const slide = (d: number) => strip.current?.scrollBy({ left: d * strip.current.clientWidth * 0.82, behavior: "smooth" });
   const arrow = "grid size-11 place-items-center rounded-full bg-ink text-ivory";
 
   return (
@@ -153,8 +151,7 @@ export function Scrapbook() {
         </header>
         <div className="relative mt-10">
           <div
-            ref={strip}
-            className="no-bar flex snap-x snap-mandatory items-center gap-7 overflow-x-auto px-[11vw] py-8 lg:grid lg:grid-cols-2 lg:items-stretch lg:gap-0 lg:overflow-visible lg:p-0"
+            className="flex flex-col items-center gap-8 px-5 py-8 lg:grid lg:grid-cols-2 lg:items-stretch lg:gap-0 lg:overflow-visible lg:px-0 lg:py-6"
           >
             {pages.map((page, p) => (
               <div
@@ -171,10 +168,7 @@ export function Scrapbook() {
           <div aria-hidden className="absolute inset-y-0 left-1/2 hidden w-20 -translate-x-1/2 bg-[linear-gradient(90deg,transparent,rgb(74_50_119/.22)_48%,rgb(74_50_119/.34)_50%,rgb(74_50_119/.14)_54%,transparent)] [mask-image:linear-gradient(transparent,#000_18%,#000_85%,transparent)] lg:block" />
           <Pressed className="-right-3 -top-40 hidden rotate-[24deg] lg:block" />
         </div>
-        <div className="flex justify-center gap-4 lg:hidden">
-          <button type="button" className={arrow} onClick={() => slide(-1)} aria-label="Previous photos"><ChevronLeft size={20} /></button>
-          <button type="button" className={arrow} onClick={() => slide(1)} aria-label="More photos"><ChevronRight size={20} /></button>
-        </div>
+
       </div>
       {viewing !== null && <Viewer index={viewing} setIndex={setViewing} />}
     </section>
