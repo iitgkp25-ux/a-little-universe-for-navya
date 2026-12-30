@@ -140,8 +140,6 @@ const Pressed = ({ className }: { className: string }) => (
 export function Scrapbook() {
   const [viewing, setViewing] = useState<number | null>(null);
   const pages = Array.from({ length: Math.ceil(photos.length / 3) }, (_, p) => photos.slice(p * 3, p * 3 + 3));
-  const arrow = "grid size-11 place-items-center rounded-full bg-ink text-ivory";
-
   return (
     <section id="scrapbook" className="py-20 md:px-6">
       <div className="paper mx-auto max-w-6xl py-14 shadow-[0_40px_90px_-30px_rgb(20_11_43/.9)] md:rounded-md md:py-16">
