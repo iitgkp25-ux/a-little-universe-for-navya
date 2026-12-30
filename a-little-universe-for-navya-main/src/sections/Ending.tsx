@@ -49,16 +49,22 @@ export function Ending() {
         {photoUrl("photo-13") && (
           <motion.figure
             {...appear(1.1)}
-            className="mx-auto mt-14 w-[min(76vw,18rem)] rotate-[-2deg] bg-[#fffdfb] p-3 pb-5 text-ink shadow-[0_18px_45px_-18px_rgb(0_0_0/.55)] sm:mt-16"
+            whileHover={{ y: -8, rotate: 0, scale: 1.035 }}
+            whileTap={{ scale: 0.97, rotate: 1 }}
+            transition={{ type: "spring", stiffness: 180, damping: 16 }}
+            className="group relative mx-auto mt-14 w-[min(76vw,18rem)] rotate-[-2deg] bg-[#fffdfb] p-3 pb-5 text-ink shadow-[0_18px_45px_-18px_rgb(0_0_0/.55)] ring-1 ring-white/50 sm:mt-16"
+            style={{ transformPerspective: 900, WebkitTapHighlightColor: "transparent" }}
           >
-            <div className="overflow-hidden bg-[#eee8e2]">
+            <div className="relative aspect-[3/4] overflow-hidden bg-[#eee8e2]">
               <img
                 src={photoUrl("photo-13")}
                 alt="A portrait of Ayush, added as one last memory"
                 loading="lazy"
                 decoding="async"
-                className="aspect-[3/4] w-full object-cover object-center"
+                className="h-full w-full origin-top scale-[1.09] object-cover object-top saturate-[1.08] contrast-[1.03] transition-transform duration-700 group-hover:scale-[1.13]"
               />
+              <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-amber-200/10 via-transparent to-white/20 opacity-70" />
+              <div aria-hidden className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-white/20" />
             </div>
             <figcaption className="px-1 pt-4 text-center font-hand text-xl leading-snug text-[#65465b]">
               And one more little piece of this story. ❤️
