@@ -1,0 +1,258 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Rosarivo";
+  src: url("@fontsource/rosarivo/files/rosarivo-latin-400-normal.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rosarivo";
+  font-style: italic;
+  src: url("@fontsource/rosarivo/files/rosarivo-latin-400-italic.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "La Belle Aurore";
+  src: url("@fontsource/la-belle-aurore/files/la-belle-aurore-latin-400-normal.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hanken Grotesk";
+  font-weight: 100 900;
+  src: url("@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2") format("woff2");
+  font-display: swap;
+}
+
+@theme {
+  --color-midnight: #170d30;
+  --color-night: #241547;
+  --color-plum: #4a3277;
+  --color-lavender: #a98fd0;
+  --color-lilac: #d9c8ec;
+  --color-blush: #f5cfd9;
+  --color-rose: #b96a85;
+  --color-champagne: #e8cd9c;
+  --color-ivory: #fdf5ee;
+  --color-ink: #38264f;
+
+  --font-serif: "Rosarivo", Georgia, serif;
+  --font-sans: "Hanken Grotesk", system-ui, sans-serif;
+  --font-hand: "La Belle Aurore", "Segoe Script", cursive;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background: var(--color-night);
+  }
+  body {
+    color-scheme: dark;
+    overflow-x: clip;
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    color: var(--color-ivory);
+    -webkit-tap-highlight-color: transparent;
+  }
+  button {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-champagne);
+    outline-offset: 4px;
+    border-radius: 6px;
+  }
+  main:focus-visible {
+    outline: none;
+  }
+  h1,
+  h2 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+  h2 {
+    font-size: clamp(2rem, 1.3rem + 2.9vw, 3.4rem);
+    line-height: 1.14;
+  }
+}
+
+@layer components {
+  /* ---- Paper ---- */
+  .paper {
+    background-color: #fbf2ee;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='p' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.035 .05' numOctaves='4' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .5 0 0 0 .32 -.08'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23p)'/%3E%3C/svg%3E"),
+      linear-gradient(160deg, #fdf6f0, #f7e9ef 60%, #f0e4f4);
+    color: var(--color-ink);
+  }
+
+  .grain {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .95 0 0 0 0 1 0 0 0 .9 -.35'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23g)'/%3E%3C/svg%3E");
+  }
+
+  /* ---- Sky ---- */
+  .sky-dusk {
+    background: linear-gradient(#2a1a52, #5b4089 38%, #9a70ab 66%, #d796b1 88%, #f0bfc6);
+  }
+  .sky-evening {
+    background: linear-gradient(170deg, #241547, #46306f 52%, #74528c);
+  }
+  .sky-midnight {
+    background: linear-gradient(#140b2b, #21143f 55%, #3d2963);
+  }
+  .cloud {
+    animation: drift 46s ease-in-out infinite alternate;
+  }
+  @keyframes drift {
+    from { transform: translateX(-3%); }
+    to { transform: translateX(4%); }
+  }
+
+  /* ---- Flowers ---- */
+  .petal {
+    transform: rotate(var(--shut)) scale(0.42, 0.72);
+    transition: transform 1.3s cubic-bezier(0.22, 1.15, 0.36, 1);
+    transition-delay: var(--d);
+  }
+  .is-open .petal {
+    transform: rotate(var(--wide)) scale(1);
+  }
+  .bed-flower .petal {
+    transition-delay: calc(var(--wait) + var(--d));
+    transition-duration: 2.2s;
+  }
+  .stamen {
+    opacity: 0;
+    transform: scale(0.3);
+    transition: opacity 0.6s 0.35s, transform 0.8s 0.35s;
+  }
+  .is-open .stamen {
+    opacity: 1;
+    transform: scale(1);
+  }
+  .sway {
+    transform-box: view-box;
+    transform-origin: 50% 100%;
+    animation: sway 7s ease-in-out infinite alternate;
+  }
+  @keyframes sway {
+    from { transform: rotate(-1.6deg); }
+    to { transform: rotate(1.8deg); }
+  }
+
+  /* ---- Butterflies ---- */
+  .wing {
+    animation: flap 0.9s ease-in-out infinite alternate;
+  }
+  @keyframes flap {
+    from { transform: scaleX(1); }
+    to { transform: scaleX(0.35); }
+  }
+
+  /* ---- Envelopes ---- */
+  .envelope {
+    perspective: 900px;
+  }
+  .flap {
+    z-index: 3;
+    transform-origin: 50% 0;
+    transition: transform 0.75s cubic-bezier(0.5, 0, 0.2, 1), z-index 0s 0.38s;
+  }
+  .envelope.is-open .flap {
+    z-index: 0;
+    transform: rotateX(180deg);
+  }
+  .slip {
+    transform: translateY(6%);
+    transition: transform 0.8s 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .envelope.is-open .slip {
+    transform: translateY(-34%);
+  }
+  .seal {
+    transition: opacity 0.3s, transform 0.4s;
+  }
+  .envelope.is-open .seal {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.25);
+  }
+
+  /* ---- Cards that turn over ---- */
+  .turn {
+    transform-style: preserve-3d;
+    transition: transform 0.8s cubic-bezier(0.4, 0.1, 0.2, 1);
+  }
+  .turn.is-turned {
+    transform: rotateY(180deg);
+  }
+  .face {
+    position: absolute;
+    inset: 0;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+  }
+
+  /* ---- Letter ---- */
+  .ruled {
+    --line: 2.4rem;
+    line-height: var(--line);
+    background-image: repeating-linear-gradient(transparent 0 calc(var(--line) - 1px), rgb(169 143 208 / 0.28) calc(var(--line) - 1px) var(--line));
+    background-position-y: -0.45rem;
+  }
+
+  /* ---- Dialogs ---- */
+  dialog {
+    margin: auto;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    max-width: none;
+    max-height: none;
+  }
+  dialog::backdrop {
+    background: rgb(20 11 43 / 0.84);
+    animation: appear 0.35s;
+  }
+  dialog[open] > * {
+    animation: rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  @keyframes appear {
+    from { opacity: 0; }
+  }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(18px) scale(0.98); }
+  }
+
+  .twinkle {
+    animation: twinkle 3.2s ease-in-out infinite alternate;
+  }
+  @keyframes twinkle {
+    from { opacity: 0.55; }
+    to { opacity: 1; }
+  }
+
+  .no-bar {
+    scrollbar-width: none;
+  }
+  .no-bar::-webkit-scrollbar {
+    display: none;
+  }
+
+  input[type="range"] {
+    accent-color: var(--color-champagne);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after,
+  *::backdrop {
+    animation: none !important;
+    transition: none !important;
+  }
+}
