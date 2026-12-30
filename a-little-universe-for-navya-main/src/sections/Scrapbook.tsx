@@ -68,7 +68,15 @@ function Polaroid({ photo, index, onOpen }: { photo: Photo; index: number; onOpe
       transition={{ type: "spring", stiffness: 160, damping: 16 }}
     >
       {import.meta.env.DEV && <AddPhoto photo={photo} />}
-      <button type="button" onClick={onOpen} aria-label={`Open photo ${index + 1}: ${photo.title}`} className="block w-full bg-[#fffdfb] p-3 pb-4 text-left text-ink shadow-[0_14px_30px_-12px_rgb(56_38_79/.5)]">
+      <motion.button
+        type="button"
+        onClick={onOpen}
+        aria-label={`Open photo ${index + 1}: ${photo.title}`}
+        className="block w-full bg-[#fffdfb] p-3 pb-4 text-left text-ink shadow-[0_14px_30px_-12px_rgb(56_38_79/.5)]"
+        style={{ transformPerspective: 900, transformStyle: "preserve-3d", WebkitTapHighlightColor: "transparent" }}
+        whileTap={{ scale: 0.96, rotateX: 3, rotateY: -3, y: 3 }}
+        transition={{ type: "spring", stiffness: 320, damping: 20 }}
+      >
         {/* Fades up from white, the way an instant photo develops. */}
         <motion.span
           className="block overflow-hidden"
@@ -84,7 +92,7 @@ function Polaroid({ photo, index, onOpen }: { photo: Photo; index: number; onOpe
           <span className="mt-1 line-clamp-2 text-lg leading-[1.6] text-ink/80 [clip-path:inset(0_0_5px)]">{photo.caption}</span>
           {photo.date && <span className="mt-1 block text-lg text-[#8c4a63]">{photo.date}</span>}
         </figcaption>
-      </button>
+      </motion.button>
       <span aria-hidden className="absolute -top-3 left-1/2 h-7 w-24 -translate-x-1/2 rotate-[-3deg]" style={{ background: TAPES[index % TAPES.length], clipPath: "polygon(0 0,3% 25%,0 50%,3% 75%,0 100%,100% 100%,97% 75%,100% 50%,97% 25%,100% 0)" }} />
     </motion.figure>
   );
