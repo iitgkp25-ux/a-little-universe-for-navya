@@ -28,9 +28,9 @@ export const opening = {
 
 export const welcome = {
   title: "A Little Universe for Navya",
-  subtitle: "Somewhere between a thousand stars, there's a little universe made just for you.",
+  subtitle: "From class 9 in 2019 to all the memories that brought us here — a little universe for you, Navya.",
   note:
-    "I know words cannot undo everything. I am not asking you to forget anything. I just wanted to create something for you, to remind you that you matter to me and that I genuinely want to do better.",
+    "We have known each other since 2019, since class 9. We became us on 15 February 2020, when I proposed to you. We are now in our seventh year of this story. I know words cannot undo hurt, but I wanted to gather some memories, say sorry honestly, and remind you how much you have meant to me.",
   createdBy: "Ayush & Navya — made for each other ❤️",
 };
 
@@ -46,9 +46,9 @@ export const welcome = {
 
 export const scrapbook = {
   title: "A little gallery of the girl who still makes my world softer.",
-  hint: "Every picture holds a little piece of a memory. Tap any one to see it closer.",
+  hint: "A little memory book: tap any photo to open it, then use the arrows to move through our pictures. ❤️",
   photos: [
-    { id: "photo-1", shape: "tall", title: "14 February 2020 — our first picture.", caption: "Our first photo together. I remember this day because after this picture, I found the courage to tell you how I felt. No matter how much time passes, this little moment will always be precious to me.", date: "14 February 2020" },
+    { id: "photo-1", shape: "tall", title: "Our first picture — 14 February 2020.", caption: "We had known each other since 2019, back in class 9. This was our first picture together. The very next day, 15 February 2020, I proposed to you. I still hold this beginning close; it is the first page of a story that became so important to me.", date: "14–15 February 2020" },
     { id: "photo-2", shape: "tall", title: "The latest picture of us.", caption: "This is the latest picture I have of us, from about two years ago. I miss being able to make memories beside you. You look beautiful here, but what I treasure most is that this is a moment we shared.", date: "A memory I still hold close" },
     { id: "photo-3", shape: "tall", title: "A little blue, a lot of beautiful.", caption: "The blue dress, the flowers around you, and that calm little smile — everything in this picture feels so lovely. You have a way of making even an ordinary corner feel like a beautiful place.", date: "" },
     { id: "photo-4", shape: "tall", title: "A whole sunshine in red.", caption: "You look so graceful here. The red outfit is stunning, but it is your quiet confidence that makes this picture stand out. I hope you always see yourself with the same admiration I see you with.", date: "" },
@@ -67,7 +67,7 @@ export const scrapbook = {
 
 export const garden = {
   title: "Little things about you that make you, YOU.",
-  hint: "Tap a bud and let it open.",
+  hint: "Tap each flower to let it bloom and reveal a little reason I appreciate you. 🌷",
   reasons: [
     { title: "Your smile.", note: "The real one, that arrives before you notice it." }, // CHECK
     { title: "Your laugh.", note: "I would know it anywhere." }, // CHECK
@@ -90,19 +90,19 @@ export const garden = {
 
 export const letter = {
   title: "Things I wish I could say a little better.",
-  hint: "Open the letter",
+  hint: "Tap the sealed envelope to open the letter. You can fold it away whenever you like.",
   greeting: "Dear Navya,",
   paragraphs: [
     "I have been trying to find the right words, but I know that words alone cannot repair what has been hurt. Still, I wanted to write to you honestly.",
     "Navya, I'm sorry for the things I did wrong and for the hurt I caused. I won't make excuses for my choices or ask you to carry the responsibility for them.",
     "You deserved more care, patience and understanding from me. If I made you feel unheard, unimportant, or anything less than respected, I am truly sorry.",
     "It has been about two years since I last saw you in person. I miss you, and I miss the simple possibility of making new memories together. But I know missing you does not erase the things I need to take responsibility for.",
-    "I still remember 14 February 2020 — our first picture together, and the day I proposed to you afterwards. That memory is precious to me. Looking at these photos reminds me how many little things about you I never want to take for granted.",
-    "I made this little universe for you because I wanted to put some of those memories and the appreciation I should have expressed more often in one place.",
+    "We have known each other since 2019, from class 9, and I will always remember 15 February 2020 — the day I proposed to you and we began our relationship. We are now in our seventh year together. I miss those late-night calls, your love and care, our shed and coaching memories, and the times we shared in Lucknow and Kota. I especially treasure our two days together in Varanasi in 2024 and again in 2025. Those moments were so good to me, and I still carry them with me.",
+    "I made this little universe for you because I wanted to put some of those memories and the appreciation I should have expressed more often in one place. I miss you — not only the big moments, but the late-night conversations, your care, the familiar routines, and the feeling of having you close.",
     "I am not asking you to forget what happened, to forgive me before you are ready, or to reply just because I made this. You do not owe me any of those things.",
-    "If there is ever room for it, I want to show through consistent actions — not promises on a page — that I can listen better, respect your feelings and do better.",
+    "I have never imagined anyone in your place, and I do not see myself trying to replace what you mean to me. I still hope we might find our way back to something kinder, but I know hope does not give me a claim over your decision. I will respect your space and accept the choice you make. If you ever choose to give us another chance, I want to earn trust slowly through consistent actions — listening better, taking responsibility, and showing care in ways you can actually feel.",
     "Whatever you choose, I hope you know that you are worthy of gentleness, happiness and a love that makes you feel safe and valued.",
-    "Take your time. You can close this page whenever you want. I made it with care, and I hope at least a few parts make you smile.",
+    "Take your time. You do not have to reply or decide anything because of this page. I hope you choose what feels right and peaceful for you. Whatever you decide, thank you for the years, the memories, and the love you gave me. I made this with care, Ayush.",
   ],
   signOff: "With love,",
   signature: "Ayush ❤️",
@@ -113,7 +113,7 @@ export const letter = {
 
 export const openWhen = {
   title: "For whenever you need a little something.",
-  hint: "They'll be here whenever you want them. There's no order, and no rush.",
+  hint: "Tap any envelope to open its little note. Close it and choose another whenever you like — there is no order or rush.",
   // CHECK: all eight messages below are drafts for you to make your own.
   letters: [
     {
@@ -195,14 +195,14 @@ export const openWhen = {
 
 export const dateIdeas = {
   title: "Some little moments I'd love to share with you.",
-  hint: "Only ideas. Any of them, none of them, or something of yours instead.",
+  hint: "Tap a card to turn it around and read the note. These are little dreams, not expectations — we can choose together, if you ever want to. ❤️",
   ideas: [
-    { scene: "sunset", title: "Watching the sunset", note: "Somewhere with a good view and nowhere to be afterwards." },
-    { scene: "movie", title: "Having a cozy movie night", note: "You pick the film. I'll bring the blankets." },
-    { scene: "walk", title: "Going on a long walk", note: "No destination. Talking optional." },
-    { scene: "explore", title: "Exploring somewhere new", note: "A street, a town, a corner neither of us has seen." },
-    { scene: "food", title: "Eating our favourite food", note: "And ordering one extra thing, just to try it." },
-    { scene: "songs", title: "Listening to songs together", note: "One earphone each, taking turns to choose." },
+    { scene: "sunset", title: "Our Varanasi days", note: "Those two days together in Varanasi in 2024 and again in 2025 are memories I keep close. The ghats, the streets, the time together — I still smile thinking about them." },
+    { scene: "movie", title: "Our late-night calls", note: "I miss those late-night calls — talking about everything and nothing, hearing your voice, and wishing the night would last a little longer." },
+    { scene: "walk", title: "Shed and coaching memories", note: "I still remember our shed and coaching days — the little conversations, familiar places, and ordinary moments that became precious because you were part of them." },
+    { scene: "explore", title: "Lucknow memories", note: "Our Lucknow memories have their own place in my heart. Every city we explored together became more than a place; it became part of our story." },
+    { scene: "food", title: "Kota days", note: "I miss our Kota memories too — the routines, the little adventures, and the feeling that even a normal day could turn into a story worth remembering." },
+    { scene: "songs", title: "Your love and care", note: "I miss the way you cared for me, checked on me, and made me feel loved in the smallest ways. I should have appreciated that care more openly." },
     { scene: "pictures", title: "Taking silly pictures", note: "The blurry ones are usually the best ones." },
     { scene: "stars", title: "Stargazing", note: "Lying on our backs, making up constellations." },
   ] satisfies DateIdea[] as DateIdea[],
@@ -213,7 +213,7 @@ export const dateIdeas = {
 
 export const stars = {
   title: "A few stars with your name on them.",
-  hint: "Touch any star.",
+  hint: "Tap any glowing star to reveal a little message. Find them all to see the constellation. ✨",
   messages: [
     "You're appreciated more than you know.",
     "Your smile deserves its own constellation.",
@@ -236,9 +236,9 @@ export const stars = {
 export const ending = {
   title: "And one last thing, Navya...",
   lines: [
-    "Thank you for the memories, including the little first picture from 14 February 2020.",
+    "Thank you for being part of my life since 2019, from class 9 to the day I proposed on 15 February 2020, and through all the years and places since then — our shed, coaching, Lucknow, Kota, and those two days in Varanasi in both 2024 and 2025. I miss our late-night calls, your love and care, and the comfort of sharing life with you.",
     "I'm sorry for the ways I hurt you. I know I have to show change through actions, not just say it.",
-    "I hope life gives you countless reasons to smile. You deserve that, whether or not I get to be beside you for them.",
+    "I never imagined anyone taking your place in my heart, and I cannot picture wanting someone else to be you. I hope there may still be a future for us, but that decision is yours. I will respect your choice and give you the space you need. I will keep hoping, quietly, that one day we can make gentler memories — without asking you to promise me anything.",
   ],
   signOff: "With love,",
   signature: "Ayush ❤️",
