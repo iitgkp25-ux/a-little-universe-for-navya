@@ -260,6 +260,6 @@ export const menu = [
 ];
 
 export const music = {
-  label: "A little music?",
+  label: "Open music here for a better experience 🎵",
   startingVolume: 0.5, // 0 is silent, 1 is loudest
 };
