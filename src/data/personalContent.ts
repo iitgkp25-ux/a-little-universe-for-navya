@@ -97,6 +97,7 @@ export const letter = {
     "Navya, I'm sorry for the things I did wrong and for the hurt I caused. I won't make excuses for my choices or ask you to carry the responsibility for them.",
     "You deserved more care, patience and understanding from me. If I made you feel unheard, unimportant, or anything less than respected, I am truly sorry.",
     "It has been about two years since I last saw you in person. I miss you, and I miss the simple possibility of making new memories together. But I know missing you does not erase the things I need to take responsibility for.",
+    "Sometimes I think about the distance between us and wonder how different things might have felt if I had known how hard these years apart would become. If I had known that one day we might be this far away from each other, I would have wished we could have found a way for you to pursue your MBBS without so much distance between us. I know your dreams and your future matter, and I would never want to take those away from you. It has already been three years in Russia, with three more still ahead. I know those days can feel incredibly long and difficult, and I wish I could make even a small part of that loneliness easier. Sometimes it feels like the days there barely move, while my own college years passed before I even realised it. I wish I could have been beside you through more of those ordinary days — to listen when things felt heavy, celebrate your little wins, and remind you that you were not alone. I cannot turn back time or change the distance we have lived with, but I want you to know that I have thought about it, and I miss the time we could have shared." ,
     "We have known each other since 2019, from class 9, and I will always remember 15 February 2020 — the day I proposed to you and we began our relationship. We are now in our seventh year together. I miss those late-night calls, your love and care, our shed and coaching memories, and the times we shared in Lucknow and Kota. I especially treasure our two days together in Varanasi in 2024 and again in 2025. Those moments were so good to me, and I still carry them with me.",
     "I made this little universe for you because I wanted to put some of those memories and the appreciation I should have expressed more often in one place. I miss you — not only the big moments, but the late-night conversations, your care, the familiar routines, and the feeling of having you close.",
     "I am not asking you to forget what happened, to forgive me before you are ready, or to reply just because I made this. You do not owe me any of those things.",
@@ -260,6 +261,6 @@ export const menu = [
 ];
 
 export const music = {
-  label: "Open music here for a better experience 🎵",
+  label: "Tap to turn on music for a better experience 🎵",
   startingVolume: 0.5, // 0 is silent, 1 is loudest
 };
