@@ -11,7 +11,7 @@ import type { DateIdea, LoveReason, OpenWhen, Photo } from "../types";
 
 export const names = {
   her: "Navya",
-  from: "Maanjaaoyrr",
+  from: "Ayush",
 };
 
 /* ── 1. The first screen ─────────────────────────────────────────── */
@@ -31,7 +31,7 @@ export const welcome = {
   subtitle: "Somewhere between a thousand stars, there's a little universe made just for you.",
   note:
     "I know words cannot undo everything. I am not asking you to forget anything. I just wanted to create something for you, to remind you that you matter to me and that I genuinely want to do better.",
-  createdBy: "Created by Maanjaaoyrr",
+  createdBy: "Ayush & Navya — made for each other ❤️",
 };
 
 /* ── 3. Photo scrapbook ──────────────────────────────────────────────
@@ -105,7 +105,7 @@ export const letter = {
     "Take your time. You can close this page whenever you want. I made it with care, and I hope at least a few parts make you smile.",
   ],
   signOff: "With love,",
-  signature: "Maanjaaoyrr ❤️",
+  signature: "Ayush ❤️",
 };
 
 /* ── 6. Open when... ─────────────────────────────────────────────────
@@ -241,7 +241,7 @@ export const ending = {
     "I hope life gives you countless reasons to smile. You deserve that, whether or not I get to be beside you for them.",
   ],
   signOff: "With love,",
-  signature: "Maanjaaoyrr ❤️",
+  signature: "Ayush ❤️",
 };
 
 /* ── Menu and music ──────────────────────────────────────────────────
